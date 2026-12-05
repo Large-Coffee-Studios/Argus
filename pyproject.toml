@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "argus-pqc"
+version = "0.1.0"
+description = "Offline cryptographic inventory and post-quantum migration triage"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+argus = "argus.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["argus"]
